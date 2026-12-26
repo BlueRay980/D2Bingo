@@ -1,6 +1,6 @@
 # D2 Raid Bingo
 
-A bingo card generator for Destiny 2 raids and LFG runs. Pick which categories of squares show up, shuffle a card, and tap squares as they happen. It's plain HTML, CSS and JavaScript with no build step, so it runs on GitHub Pages as-is and works on phones and desktop.
+A bingo card generator for Destiny 2 raids and LFG runs. Pick which categories of squares show up, shuffle a card, and tap squares as they happen. It's plain HTML, CSS and JavaScript with no build step, so it runs on GitHub Pages as-is and works on phones and desktop. https://blueray980.github.io/D2Bingo/
 
 ## Features
 

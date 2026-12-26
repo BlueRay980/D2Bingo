@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>D2 Raid Bingo</title>
+<meta name="description" content="Destiny 2 raid and LFG bingo card generator with category filters.">
+<meta name="theme-color" content="#0b1015">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="D2 Bingo">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><div class="wrap">
+  <div><h1>D2 Raid Bingo</h1><p>Shuffle a card, join the fireteam, tap squares as they happen.</p></div>
+  <div id="status">BINGO</div>
+</div></header>
+
+<main class="wrap"><div class="layout">
+<section>
+  <div class="bar">
+    <button id="shuffle">Shuffle card</button>
+    <button id="clear">Clear marks</button>
+    <button id="edit" aria-pressed="false">Reroll squares</button>
+    <button id="copy">Copy card</button>
+  </div>
+  <div id="card" aria-label="Bingo card"></div>
+  <p class="note" id="hint">Tap a square to mark it. Turn on Reroll squares, then tap one to swap just that square.</p>
+</section>
+
+<aside>
+  <div class="box">
+    <h2>Categories</h2>
+    <div class="cats" id="cats"></div>
+    <div class="row"><button id="all">All</button><button id="none">None</button></div>
+    <p id="pool"></p>
+  </div>
+  <div class="box">
+    <h2>Card options</h2>
+    <label class="opt">Card look <select id="look"><option value="light">White</option><option value="dark">Dark gray</option></select></label>
+    <label class="opt">Size <select id="size"><option value="3">3 × 3</option><option value="4">4 × 4</option><option value="5" selected>5 × 5</option></select></label>
+    <label class="opt"><input type="checkbox" id="free" checked> Free center square (odd sizes)</label>
+    <label class="opt"><input type="checkbox" id="balanced" checked> Spread evenly across categories</label>
+    <label class="opt"><input type="checkbox" id="noconf" checked> No contradicting squares</label>
+    <label class="opt">Sort card by <select id="sort"><option value="random">Random</option><option value="cat">Category</option></select></label>
+  </div>
+</aside>
+</div>
+
+<section class="all">
+  <h2>Every square, by category</h2>
+  <div class="groups" id="groups"></div>
+</section>
+</main>
+
+<script src="squares.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
